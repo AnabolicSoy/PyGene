@@ -7,3 +7,6 @@ interaction types in the code, one interaction type that is yet to be implemente
 
 Genes are activated by promoters and code for molecules, however the way genes code for molecules is through a hashing function , Gene.code -> hashFunction -> moleculeID.
 The hashFunction has a greater output domain than the globalMoleculeArray length, because it serves as a proxy for genes that do not code for functional proteins, when the output of HashFunction(Gene.code) > globalMoleculeArray the gene has no real output when its promoter is activated, THIS IS INTENDED.
+
+A system for viewing specific cell data is also present, such that the user can see what matabolic pathways a cell has and what genes produce which molecules, and 
+a time view of mlecule concentrations.
